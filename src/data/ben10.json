@@ -1,0 +1,32 @@
+{
+  "category": "Ben 10 Aliens",
+  "words": [
+    "Heatblast","Wildmutt","Diamondhead","XLR8","Grey Matter","Four Arms",
+    "Stinkfly","Ripjaws","Upgrade","Ghostfreak","Cannonbolt","Wildvine",
+    "Blitzwolfer","Snare-oh","Frankenstrike","Upchuck","Ditto","Eye Guy",
+    "Way Big","Spitter","Buzzshock","Arctiguana","Swampfire","Echo Echo",
+    "Humungousaur","Jetray","Big Chill","Chromastone","Brainstorm",
+    "Spidermonkey","Goop","Alien X","Lodestar","Rath","Ampfibian",
+    "Water Hazard","Terraspin","NRG","Armodrillo","Clockwork","Fasttrack",
+    "ChamAlien","Jury Rigg","Feedback","Bloxx","Gravattack","Crashhopper",
+    "Ball Weevil","Walkatrout","Pesky Dust","Mole-Stache","Kickin Hawk",
+    "Toepick","Astrodactyl","Bullfrag","Atomix","The Worst","Gutrot"
+  ],
+  "pairs": [
+    { "crew": "Heatblast", "imposter": "Swampfire" },
+    { "crew": "XLR8", "imposter": "Fasttrack" },
+    { "crew": "Four Arms", "imposter": "Humungousaur" },
+    { "crew": "Ghostfreak", "imposter": "Big Chill" },
+    { "crew": "Diamondhead", "imposter": "Chromastone" },
+    { "crew": "Upgrade", "imposter": "Feedback" },
+    { "crew": "Cannonbolt", "imposter": "Gravattack" },
+    { "crew": "Echo Echo", "imposter": "Ditto" },
+    { "crew": "Alien X", "imposter": "Clockwork" },
+    { "crew": "Spidermonkey", "imposter": "Wildmutt" },
+    { "crew": "Brainstorm", "imposter": "Grey Matter" },
+    { "crew": "Rath", "imposter": "Crashhopper" },
+    { "crew": "Jetray", "imposter": "Stinkfly" },
+    { "crew": "Lodestar", "imposter": "Armodrillo" },
+    { "crew": "Atomix", "imposter": "NRG" }
+  ]
+}

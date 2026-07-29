@@ -1,0 +1,32 @@
+{
+  "category": "Mobile Games",
+  "words": [
+    "PUBG Mobile","Free Fire","Clash of Clans","Clash Royale","Candy Crush",
+    "Among Us","Subway Surfers","Temple Run","Angry Birds","Fruit Ninja",
+    "Monument Valley","Alto's Adventure","Pokémon GO","Ingress","Brawl Stars",
+    "Hay Day","Boom Beach","Clash Mini","Squad Busters","Stumble Guys",
+    "Fall Guys Mobile","Call of Duty Mobile","Fortnite Mobile","Mobile Legends",
+    "Arena of Valor","Genshin Impact","Honkai Star Rail","Minecraft","Roblox",
+    "Terraria","Stardew Valley","Alto's Odyssey","Cut the Rope","Plants vs Zombies",
+    "Doodle Jump","Crossy Road","Geometry Dash","Flappy Bird","Super Mario Run",
+    "Mario Kart Tour","FIFA Mobile","eFootball","NBA Live Mobile","Chess.com",
+    "Wordle","8 Ball Pool","Ludo King","Carrom Pool","Uno","Asphalt 9"
+  ],
+  "pairs": [
+    { "crew": "PUBG Mobile", "imposter": "Free Fire" },
+    { "crew": "Clash of Clans", "imposter": "Boom Beach" },
+    { "crew": "Clash Royale", "imposter": "Brawl Stars" },
+    { "crew": "Candy Crush", "imposter": "Fruit Ninja" },
+    { "crew": "Subway Surfers", "imposter": "Temple Run" },
+    { "crew": "Pokémon GO", "imposter": "Ingress" },
+    { "crew": "Among Us", "imposter": "Stumble Guys" },
+    { "crew": "Genshin Impact", "imposter": "Honkai Star Rail" },
+    { "crew": "Minecraft", "imposter": "Terraria" },
+    { "crew": "FIFA Mobile", "imposter": "eFootball" },
+    { "crew": "Geometry Dash", "imposter": "Doodle Jump" },
+    { "crew": "Roblox", "imposter": "Minecraft" },
+    { "crew": "Mobile Legends", "imposter": "Arena of Valor" },
+    { "crew": "Mario Kart Tour", "imposter": "Asphalt 9" },
+    { "crew": "Ludo King", "imposter": "Carrom Pool" }
+  ]
+}

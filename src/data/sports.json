@@ -1,0 +1,30 @@
+{
+  "category": "Sports",
+  "words": [
+    "Football","Cricket","Basketball","Tennis","Badminton","Table Tennis",
+    "Volleyball","Baseball","Hockey","Rugby","Swimming","Athletics","Cycling",
+    "Boxing","Wrestling","Judo","Karate","Taekwondo","Gymnastics","Archery",
+    "Golf","Skiing","Snowboarding","Surfing","Skateboarding","Rock Climbing",
+    "Marathon","Triathlon","Rowing","Sailing","Fencing","Shooting","Equestrian",
+    "Weightlifting","Powerlifting","Crossfit","Polo","Lacrosse","Handball",
+    "Water Polo","Squash","Racquetball","Snooker","Darts","Bowling","Curling",
+    "Bobsled","Luge","Biathlon","Pentathlon"
+  ],
+  "pairs": [
+    { "crew": "Football", "imposter": "Rugby" },
+    { "crew": "Cricket", "imposter": "Baseball" },
+    { "crew": "Tennis", "imposter": "Badminton" },
+    { "crew": "Swimming", "imposter": "Water Polo" },
+    { "crew": "Boxing", "imposter": "Wrestling" },
+    { "crew": "Judo", "imposter": "Karate" },
+    { "crew": "Skiing", "imposter": "Snowboarding" },
+    { "crew": "Surfing", "imposter": "Skateboarding" },
+    { "crew": "Cycling", "imposter": "Triathlon" },
+    { "crew": "Golf", "imposter": "Polo" },
+    { "crew": "Snooker", "imposter": "Billiards" },
+    { "crew": "Fencing", "imposter": "Archery" },
+    { "crew": "Rowing", "imposter": "Sailing" },
+    { "crew": "Volleyball", "imposter": "Handball" },
+    { "crew": "Table Tennis", "imposter": "Squash" }
+  ]
+}

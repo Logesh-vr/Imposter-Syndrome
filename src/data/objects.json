@@ -1,0 +1,29 @@
+{
+  "category": "Objects",
+  "words": [
+    "Chair","Table","Lamp","Mirror","Clock","Umbrella","Backpack","Pencil",
+    "Scissors","Stapler","Keyboard","Mouse","Headphones","Calculator",
+    "Camera","Telescope","Microscope","Compass","Thermometer","Flashlight",
+    "Candle","Book","Notebook","Envelope","Stamp","Ruler","Eraser","Tape",
+    "Glue","Hammer","Screwdriver","Wrench","Drill","Saw","Ladder","Bucket",
+    "Broom","Mop","Pillow","Blanket","Towel","Soap","Toothbrush","Comb",
+    "Wallet","Keys","Watch","Ring","Necklace","Hat"
+  ],
+  "pairs": [
+    { "crew": "Chair", "imposter": "Stool" },
+    { "crew": "Clock", "imposter": "Watch" },
+    { "crew": "Pencil", "imposter": "Pen" },
+    { "crew": "Scissors", "imposter": "Knife" },
+    { "crew": "Keyboard", "imposter": "Typewriter" },
+    { "crew": "Headphones", "imposter": "Earbuds" },
+    { "crew": "Camera", "imposter": "Telescope" },
+    { "crew": "Hammer", "imposter": "Mallet" },
+    { "crew": "Screwdriver", "imposter": "Wrench" },
+    { "crew": "Broom", "imposter": "Mop" },
+    { "crew": "Pillow", "imposter": "Blanket" },
+    { "crew": "Candle", "imposter": "Flashlight" },
+    { "crew": "Book", "imposter": "Notebook" },
+    { "crew": "Ring", "imposter": "Necklace" },
+    { "crew": "Backpack", "imposter": "Bag" }
+  ]
+}

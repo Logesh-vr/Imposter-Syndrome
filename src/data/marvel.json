@@ -1,0 +1,30 @@
+{
+  "category": "Marvel",
+  "words": [
+    "Iron Man","Captain America","Thor","Hulk","Black Widow","Hawkeye",
+    "Spider-Man","Doctor Strange","Black Panther","Ant-Man","Wasp",
+    "Scarlet Witch","Vision","Falcon","Winter Soldier","War Machine",
+    "Captain Marvel","Nick Fury","Groot","Rocket Raccoon","Star-Lord",
+    "Gamora","Drax","Mantis","Nebula","Loki","Thanos","Ultron","Red Skull",
+    "Magneto","Wolverine","Cyclops","Storm","Jean Grey","Deadpool",
+    "Daredevil","Luke Cage","Jessica Jones","Iron Fist","Moon Knight",
+    "Ms. Marvel","She-Hulk","Shang-Chi","Eternals","Blade","Ghost Rider"
+  ],
+  "pairs": [
+    { "crew": "Iron Man", "imposter": "War Machine" },
+    { "crew": "Thor", "imposter": "Loki" },
+    { "crew": "Hulk", "imposter": "She-Hulk" },
+    { "crew": "Spider-Man", "imposter": "Daredevil" },
+    { "crew": "Black Widow", "imposter": "Gamora" },
+    { "crew": "Captain America", "imposter": "Winter Soldier" },
+    { "crew": "Doctor Strange", "imposter": "Scarlet Witch" },
+    { "crew": "Thanos", "imposter": "Ultron" },
+    { "crew": "Wolverine", "imposter": "Deadpool" },
+    { "crew": "Star-Lord", "imposter": "Rocket Raccoon" },
+    { "crew": "Black Panther", "imposter": "Shang-Chi" },
+    { "crew": "Ant-Man", "imposter": "Wasp" },
+    { "crew": "Captain Marvel", "imposter": "Ms. Marvel" },
+    { "crew": "Cyclops", "imposter": "Hawkeye" },
+    { "crew": "Groot", "imposter": "Drax" }
+  ]
+}

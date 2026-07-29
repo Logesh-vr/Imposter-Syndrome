@@ -1,0 +1,33 @@
+{
+  "category": "Famous Places",
+  "words": [
+    "Eiffel Tower","Big Ben","Colosseum","Taj Mahal","Great Wall of China",
+    "Statue of Liberty","Sydney Opera House","Machu Picchu","Angkor Wat",
+    "Petra","Chichen Itza","Christ the Redeemer","Stonehenge","Parthenon",
+    "Acropolis","Burj Khalifa","Empire State Building","Sagrada Familia",
+    "Louvre","Vatican","Westminster Abbey","Tower of London","Golden Gate Bridge",
+    "Mount Fuji","Niagara Falls","Grand Canyon","Amazon Rainforest",
+    "Sahara Desert","Everest Base Camp","Great Barrier Reef","Serengeti",
+    "Northern Lights","Dead Sea","Victoria Falls","Patagonia","Bali",
+    "Santorini","Maldives","Dubrovnik","Tokyo Skytree","Times Square",
+    "Red Square","Forbidden City","St. Basil's Cathedral","Pyramids of Giza",
+    "Alhambra","Versailles","Neuschwanstein Castle","Hagia Sophia","Colosseo"
+  ],
+  "pairs": [
+    { "crew": "Eiffel Tower", "imposter": "Burj Khalifa" },
+    { "crew": "Taj Mahal", "imposter": "Angkor Wat" },
+    { "crew": "Colosseum", "imposter": "Parthenon" },
+    { "crew": "Great Wall of China", "imposter": "Stonehenge" },
+    { "crew": "Statue of Liberty", "imposter": "Christ the Redeemer" },
+    { "crew": "Grand Canyon", "imposter": "Victoria Falls" },
+    { "crew": "Mount Fuji", "imposter": "Everest Base Camp" },
+    { "crew": "Times Square", "imposter": "Red Square" },
+    { "crew": "Pyramids of Giza", "imposter": "Petra" },
+    { "crew": "Sydney Opera House", "imposter": "Sagrada Familia" },
+    { "crew": "Golden Gate Bridge", "imposter": "Westminster Abbey" },
+    { "crew": "Santorini", "imposter": "Maldives" },
+    { "crew": "Louvre", "imposter": "Vatican" },
+    { "crew": "Northern Lights", "imposter": "Great Barrier Reef" },
+    { "crew": "Machu Picchu", "imposter": "Chichen Itza" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "category": "Animals",
+  "words": [
+    "Tiger","Lion","Elephant","Giraffe","Zebra","Cheetah","Leopard","Jaguar",
+    "Gorilla","Chimpanzee","Orangutan","Wolf","Fox","Bear","Polar Bear",
+    "Grizzly Bear","Panda","Koala","Kangaroo","Platypus","Dolphin","Whale",
+    "Shark","Octopus","Jellyfish","Sea Turtle","Crocodile","Alligator",
+    "Python","Cobra","Komodo Dragon","Eagle","Hawk","Owl","Parrot","Flamingo",
+    "Penguin","Peacock","Ostrich","Albatross","Deer","Moose","Elk","Bison",
+    "Rhino","Hippo","Camel","Horse","Donkey","Goat"
+  ],
+  "pairs": [
+    { "crew": "Tiger", "imposter": "Leopard" },
+    { "crew": "Lion", "imposter": "Cheetah" },
+    { "crew": "Wolf", "imposter": "Fox" },
+    { "crew": "Dolphin", "imposter": "Shark" },
+    { "crew": "Eagle", "imposter": "Hawk" },
+    { "crew": "Crocodile", "imposter": "Alligator" },
+    { "crew": "Gorilla", "imposter": "Chimpanzee" },
+    { "crew": "Elephant", "imposter": "Rhino" },
+    { "crew": "Penguin", "imposter": "Flamingo" },
+    { "crew": "Kangaroo", "imposter": "Koala" },
+    { "crew": "Polar Bear", "imposter": "Grizzly Bear" },
+    { "crew": "Python", "imposter": "Cobra" },
+    { "crew": "Whale", "imposter": "Dolphin" },
+    { "crew": "Moose", "imposter": "Deer" },
+    { "crew": "Hippo", "imposter": "Rhino" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "category": "Famous Anime",
+  "words": [
+    "Naruto","One Piece","Dragon Ball Z","Demon Slayer","Attack on Titan",
+    "My Hero Academia","Death Note","Fullmetal Alchemist","Bleach","Hunter x Hunter",
+    "Sword Art Online","Tokyo Ghoul","One Punch Man","Fairy Tail","Black Clover",
+    "Jujutsu Kaisen","Chainsaw Man","Spy x Family","Vinland Saga","Re:Zero",
+    "Steins;Gate","Code Geass","Neon Genesis Evangelion","Cowboy Bebop",
+    "Your Lie in April","Violet Evergarden","Anohana","Clannad","Toradora",
+    "Ouran High School","Haikyuu","Kuroko's Basketball","Slam Dunk",
+    "Food Wars","Overlord","No Game No Life","The Rising of the Shield Hero",
+    "That Time I Got Reincarnated as a Slime","Sword Art Online Alicization",
+    "Mob Psycho 100","Assassination Classroom","Soul Eater","Blue Exorcist",
+    "Noragami","Parasyte","Terror in Resonance","Ajin","Inuyasha","Sailor Moon"
+  ],
+  "pairs": [
+    { "crew": "Naruto", "imposter": "Bleach" },
+    { "crew": "One Piece", "imposter": "Fairy Tail" },
+    { "crew": "Dragon Ball Z", "imposter": "One Punch Man" },
+    { "crew": "Demon Slayer", "imposter": "Jujutsu Kaisen" },
+    { "crew": "Attack on Titan", "imposter": "Vinland Saga" },
+    { "crew": "My Hero Academia", "imposter": "Black Clover" },
+    { "crew": "Death Note", "imposter": "Code Geass" },
+    { "crew": "Fullmetal Alchemist", "imposter": "Soul Eater" },
+    { "crew": "Hunter x Hunter", "imposter": "Assassination Classroom" },
+    { "crew": "Haikyuu", "imposter": "Kuroko's Basketball" },
+    { "crew": "Steins;Gate", "imposter": "Re:Zero" },
+    { "crew": "Chainsaw Man", "imposter": "Mob Psycho 100" },
+    { "crew": "Cowboy Bebop", "imposter": "Trigun" },
+    { "crew": "Sailor Moon", "imposter": "Inuyasha" },
+    { "crew": "Overlord", "imposter": "No Game No Life" }
+  ]
+}

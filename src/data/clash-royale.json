@@ -1,0 +1,42 @@
+{
+  "category": "Clash Royale",
+  "words": [
+    "Knight","Archers","Goblin","Giant","P.E.K.K.A","Minions","Balloon",
+    "Witch","Skeleton Army","Bomber","Musketeer","Baby Dragon","Prince",
+    "Barbarians","Goblin Barrel","Valkyrie","Skeleton","Minion Horde",
+    "Hog Rider","Wizard","Royal Giant","Cannon","Fireball","Zap","Arrows",
+    "Rage","Rocket","Goblin Hut","Tesla","Bomb Tower","Inferno Tower",
+    "X-Bow","Mortar","Tombstone","Barbarian Hut","Freeze","Mirror",
+    "Lightning","Poison","Earthquake","Tornado","Clone","Heal Spirit",
+    "Mega Knight","Electro Wizard","Sparky","Lava Hound","Ice Wizard",
+    "Princess","Dark Prince","Magic Archer","Hunter","Night Witch",
+    "Goblin Giant","Fisherman","Ram Rider","Battle Healer","Electro Dragon",
+    "Firecracker","Miner","Goblin Cage","Rascals","Royal Hogs",
+    "Zappies","Flying Machine","Wall Breakers","Royal Delivery",
+    "Skeleton Dragons","Phoenix","Monk","Little Prince","Archer Queen",
+    "Golden Knight","Mighty Miner","Goblin Machine","Super Witch",
+    "Electro Giant","Ice Golem","Giant Skeleton","Inferno Dragon",
+    "Bandit","Cannon Cart","Battle Ram","Three Musketeers","Mega Minion",
+    "Skeleton Barrel","Graveyard","Spear Goblins","Fire Spirit",
+    "Ice Spirit","Bats","Guards","Electro Spirit","Royal Ghost",
+    "Mother Witch","E-Barbs","Log","Giant Snowball","Skeleton King",
+    "Elite Barbarians"
+  ],
+  "pairs": [
+    { "crew": "Hog Rider", "imposter": "Ram Rider" },
+    { "crew": "Mega Knight", "imposter": "Prince" },
+    { "crew": "Sparky", "imposter": "Electro Wizard" },
+    { "crew": "Witch", "imposter": "Night Witch" },
+    { "crew": "P.E.K.K.A", "imposter": "Giant Skeleton" },
+    { "crew": "Fireball", "imposter": "Rocket" },
+    { "crew": "Lava Hound", "imposter": "Baby Dragon" },
+    { "crew": "Miner", "imposter": "Goblin" },
+    { "crew": "Cannon", "imposter": "Mortar" },
+    { "crew": "Inferno Tower", "imposter": "Tesla" },
+    { "crew": "Zap", "imposter": "Lightning" },
+    { "crew": "Skeleton Army", "imposter": "Goblin Barrel" },
+    { "crew": "Princess", "imposter": "Magic Archer" },
+    { "crew": "Ice Wizard", "imposter": "Wizard" },
+    { "crew": "Dark Prince", "imposter": "Knight" }
+  ]
+}

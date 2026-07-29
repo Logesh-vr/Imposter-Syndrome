@@ -1,0 +1,30 @@
+{
+  "category": "Food",
+  "words": [
+    "Pizza","Burger","Sushi","Tacos","Pasta","Ramen","Biryani","Pancakes",
+    "Waffles","Fried Chicken","Hot Dog","Sandwich","Steak","Salad","Soup",
+    "Curry","Dumplings","Spring Rolls","Noodles","Fried Rice","Samosa",
+    "Falafel","Shawarma","Pho","Paella","Lasagna","Mac and Cheese",
+    "Grilled Cheese","Fish and Chips","Nachos","Quesadilla","Burrito",
+    "Cheesecake","Ice Cream","Brownie","Cookie","Donut","Croissant",
+    "Muffin","Cinnamon Roll","French Toast","Crepe","Tiramisu","Baklava",
+    "Mochi","Churros","Apple Pie","Banana Split","Milkshake","Smoothie"
+  ],
+  "pairs": [
+    { "crew": "Pizza", "imposter": "Flatbread" },
+    { "crew": "Burger", "imposter": "Sandwich" },
+    { "crew": "Ramen", "imposter": "Pho" },
+    { "crew": "Sushi", "imposter": "Sashimi" },
+    { "crew": "Tacos", "imposter": "Burrito" },
+    { "crew": "Pasta", "imposter": "Noodles" },
+    { "crew": "Biryani", "imposter": "Fried Rice" },
+    { "crew": "Pancakes", "imposter": "Waffles" },
+    { "crew": "Cookie", "imposter": "Brownie" },
+    { "crew": "Donut", "imposter": "Muffin" },
+    { "crew": "Crepe", "imposter": "French Toast" },
+    { "crew": "Curry", "imposter": "Stew" },
+    { "crew": "Cheesecake", "imposter": "Tiramisu" },
+    { "crew": "Hot Dog", "imposter": "Corndog" },
+    { "crew": "Nachos", "imposter": "Quesadilla" }
+  ]
+}
