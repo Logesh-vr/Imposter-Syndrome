@@ -22,23 +22,47 @@ export default function Settings() {
     show: { opacity: 1, y: 0, transition: { type: 'spring' as const, stiffness: 280, damping: 22 } },
   };
 
+  const SectionLabel = ({ children }: { children: React.ReactNode }) => (
+    <p className="font-cinzel text-xs tracking-widest uppercase mb-3 px-1" style={{ color: '#4a3a6a' }}>
+      {children}
+    </p>
+  );
+
   return (
-    <div className="min-h-screen bg-[#111111] flex flex-col">
-      {/* Header */}
-      <div className="sticky top-0 z-10 bg-[#111111]/90 backdrop-blur-md border-b border-white/5">
+    <div className="min-h-screen flex flex-col" style={{ background: '#07030e' }}>
+
+      {/* Sticky header */}
+      <div
+        className="sticky top-0 z-10 backdrop-blur-md"
+        style={{
+          background: 'rgba(7,3,14,0.88)',
+          borderBottom: '1px solid rgba(124,58,237,0.18)',
+        }}
+      >
         <div className="flex items-center gap-3 px-4 py-4 max-w-lg mx-auto">
           <button
             onClick={() => navigate('/')}
-            className="p-2 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition-colors"
+            className="p-2 rounded-xl transition-colors"
+            style={{ color: '#6d5a9c' }}
+            onMouseEnter={e => (e.currentTarget.style.color = '#e0ccaa')}
+            onMouseLeave={e => (e.currentTarget.style.color = '#6d5a9c')}
           >
             <ChevronLeft size={22} />
           </button>
-          <h2 className="text-white font-bold text-lg">Settings</h2>
+          <h2 className="font-cinzel text-base font-bold tracking-widest" style={{ color: '#c9973a' }}>
+            Settings
+          </h2>
         </div>
       </div>
 
-      <div className="flex-1 overflow-y-auto">
-        <div className="max-w-lg mx-auto px-4 pt-6 pb-20">
+      {/* Ambient glow */}
+      <div className="fixed inset-0 pointer-events-none overflow-hidden">
+        <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full blur-3xl"
+             style={{ background: 'rgba(88,28,135,0.1)' }} />
+      </div>
+
+      <div className="flex-1 overflow-y-auto relative z-10">
+        <div className="max-w-lg mx-auto px-4 pt-6 pb-24">
           <motion.div
             variants={animationsEnabled ? container : undefined}
             initial={animationsEnabled ? 'hidden' : undefined}
@@ -47,10 +71,8 @@ export default function Settings() {
           >
             {/* Experience */}
             <motion.div variants={animationsEnabled ? item : undefined}>
-              <p className="text-xs text-gray-600 uppercase tracking-widest font-bold mb-3 px-1">
-                Experience
-              </p>
-              <Card>
+              <SectionLabel>Experience</SectionLabel>
+              <Card glow="purple">
                 <div className="flex flex-col gap-5">
                   <Toggle
                     label="Animations"
@@ -58,10 +80,10 @@ export default function Settings() {
                     checked={settings.animationsEnabled}
                     onChange={(v) => updateSettings({ animationsEnabled: v })}
                   />
-                  <div className="border-t border-white/5" />
+                  <div style={{ borderTop: '1px solid rgba(124,58,237,0.15)' }} />
                   <Toggle
                     label="Vibration"
-                    description="Brief haptic pulse when revealing a role"
+                    description="Brief haptic pulse when drawing a card"
                     checked={settings.vibrationEnabled}
                     onChange={(v) => updateSettings({ vibrationEnabled: v })}
                   />
@@ -71,36 +93,32 @@ export default function Settings() {
 
             {/* About */}
             <motion.div variants={animationsEnabled ? item : undefined}>
-              <p className="text-xs text-gray-600 uppercase tracking-widest font-bold mb-3 px-1">
-                About
-              </p>
+              <SectionLabel>About</SectionLabel>
               <Card>
-                <div className="flex flex-col gap-3">
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-400 text-sm">App</span>
-                    <span className="text-gray-300 text-sm font-medium">Imposter Syndrome</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-400 text-sm">Version</span>
-                    <span className="text-gray-300 text-sm font-medium">1.0.0</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-400 text-sm">Internet Required</span>
-                    <span className="text-cyan-400 text-sm font-medium">Never</span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-gray-400 text-sm">Data Stored</span>
-                    <span className="text-gray-300 text-sm font-medium">Locally only</span>
-                  </div>
+                <div className="flex flex-col gap-3.5">
+                  {[
+                    { label: 'App', value: 'Imposter Syndrome', highlight: false },
+                    { label: 'Version', value: '1.0.0', highlight: false },
+                    { label: 'Internet Required', value: 'Never', highlight: true },
+                    { label: 'Data Stored', value: 'Locally only', highlight: false },
+                  ].map(({ label, value, highlight }) => (
+                    <div key={label} className="flex justify-between items-center">
+                      <span className="text-sm" style={{ color: '#5b4d7a' }}>{label}</span>
+                      <span
+                        className="font-cinzel text-xs font-semibold tracking-wide"
+                        style={{ color: highlight ? '#c9973a' : '#9d86c7' }}
+                      >
+                        {value}
+                      </span>
+                    </div>
+                  ))}
                 </div>
               </Card>
             </motion.div>
 
             {/* Reset */}
             <motion.div variants={animationsEnabled ? item : undefined}>
-              <p className="text-xs text-gray-600 uppercase tracking-widest font-bold mb-3 px-1">
-                Reset
-              </p>
+              <SectionLabel>Reset</SectionLabel>
               <Button
                 variant="ghost"
                 fullWidth
@@ -110,7 +128,7 @@ export default function Settings() {
                 }}
                 className="flex items-center justify-center gap-2"
               >
-                <RotateCcw size={16} />
+                <RotateCcw size={15} />
                 Reset All Settings
               </Button>
             </motion.div>

@@ -6,25 +6,27 @@ interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
 }
 
 export const Input = forwardRef<HTMLInputElement, InputProps>(
-  ({ label, error, className = '', ...props }, ref) => {
+  ({ label, error, className = '', style, ...props }, ref) => {
     return (
       <div className="flex flex-col gap-1.5">
         {label && (
-          <label className="text-sm font-medium text-gray-400">{label}</label>
+          <label className="font-cinzel text-xs tracking-widest uppercase" style={{ color: '#4a3a6a' }}>
+            {label}
+          </label>
         )}
         <input
           ref={ref}
-          className={[
-            'w-full bg-white/5 border border-white/10 rounded-2xl px-4 py-3',
-            'text-white placeholder-gray-600 text-base',
-            'focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent',
-            'transition-all duration-200',
-            error ? 'border-red-500/60 focus:ring-red-500' : '',
-            className,
-          ].join(' ')}
+          className={['w-full rounded-2xl px-4 py-3 text-sm', 'focus:outline-none transition-all duration-200', className].join(' ')}
+          style={{
+            background: 'rgba(124,58,237,0.07)',
+            border: error ? '1px solid rgba(220,38,38,0.6)' : '1px solid rgba(124,58,237,0.25)',
+            color: '#e0ccaa',
+            /* placeholder handled below via CSS variables trick */
+            ...style,
+          }}
           {...props}
         />
-        {error && <p className="text-xs text-red-400">{error}</p>}
+        {error && <p className="font-cinzel text-xs" style={{ color: '#f87171' }}>{error}</p>}
       </div>
     );
   }

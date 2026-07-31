@@ -1,20 +1,21 @@
-/* ── Google Font import — must be first ────────────────── */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap');
+/* ── Mystical fonts — must be first ──────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 @import "tailwindcss";
 
 /* ── Custom theme tokens ─────────────────────────────────── */
 :root {
-  --bg-base: #111111;
-  --bg-card: #1c1c1c;
-  --color-primary: #9333ea;   /* purple-600 */
-  --color-accent: #06b6d4;    /* cyan-500   */
+  --bg-base: #07030e;       /* near-black with deep purple tint */
+  --bg-card: #100619;       /* deep purple-black card surface */
+  --color-primary: #7c3aed; /* violet */
+  --color-gold: #c9973a;    /* tarot gold */
+  --color-glow-r: 139;
+  --color-glow-g: 92;
+  --color-glow-b: 246;
 }
 
 /* ── Global resets ───────────────────────────────────────── */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
+*, *::before, *::after { box-sizing: border-box; }
 
 html {
   font-size: 16px;
@@ -25,20 +26,16 @@ html {
 body {
   margin: 0;
   background-color: var(--bg-base);
-  color: #fff;
-  font-family: 'Inter', 'Outfit', system-ui, -apple-system, sans-serif;
+  color: #e0ccaa;           /* parchment default text */
+  font-family: 'Inter', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overscroll-behavior: none;
-  /* Prevent tap highlight on mobile */
   -webkit-tap-highlight-color: transparent;
 }
 
 /* ── Prevent pull-to-refresh on iOS ─────────────────────── */
-body {
-  overflow: hidden;
-  height: 100dvh;
-}
+body { overflow: hidden; height: 100dvh; }
 
 #root {
   height: 100dvh;
@@ -46,19 +43,45 @@ body {
   overscroll-behavior: contain;
 }
 
-/* ── Card flip 3D helpers ────────────────────────────────── */
-.backface-hidden {
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+/* ── Cinzel (mystical) heading class ─────────────────────── */
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
 }
 
-/* ── Scrollbar hide (mobile-friendly) ───────────────────── */
+/* ── Tarot gold text ──────────────────────────────────────── */
+.text-gold { color: var(--color-gold); }
+
+/* ── Card glow utilities ──────────────────────────────────── */
+.glow-purple {
+  box-shadow:
+    0 0 30px rgba(139, 92, 246, 0.35),
+    0 0 80px rgba(139, 92, 246, 0.15);
+}
+
+.glow-gold {
+  box-shadow:
+    0 0 20px rgba(201, 151, 58, 0.4),
+    0 0 60px rgba(201, 151, 58, 0.15);
+}
+
+.glow-red {
+  box-shadow:
+    0 0 30px rgba(220, 38, 38, 0.35),
+    0 0 80px rgba(220, 38, 38, 0.15);
+}
+
+.glow-cyan {
+  box-shadow:
+    0 0 30px rgba(6, 182, 212, 0.35),
+    0 0 80px rgba(6, 182, 212, 0.15);
+}
+
+/* ── Scrollbar hide ───────────────────────────────────────── */
 ::-webkit-scrollbar { display: none; }
 * { scrollbar-width: none; }
 
 /* ── Selection ───────────────────────────────────────────── */
 ::selection {
-  background: rgba(147, 51, 234, 0.3);
-  color: #fff;
+  background: rgba(124, 58, 237, 0.35);
+  color: #e0ccaa;
 }
-

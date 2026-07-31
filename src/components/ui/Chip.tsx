@@ -18,14 +18,19 @@ export function Chip({ label, emoji, selected, onToggle }: ChipProps) {
       onClick={onToggle}
       whileTap={animationsEnabled ? { scale: 0.93 } : undefined}
       transition={{ type: 'spring', stiffness: 400, damping: 25 }}
-      className={[
-        'flex items-center gap-2 px-4 py-2.5 rounded-2xl text-sm font-medium transition-all duration-200 select-none',
-        selected
-          ? 'bg-purple-600 text-white ring-1 ring-purple-400/50 shadow-md shadow-purple-500/20'
-          : 'bg-white/5 text-gray-400 border border-white/10 hover:border-purple-500/40 hover:text-gray-200',
-      ].join(' ')}
+      className="flex items-center gap-2 px-3.5 py-2 rounded-2xl text-xs transition-all duration-200 select-none font-cinzel tracking-wide"
+      style={selected ? {
+        background: 'linear-gradient(135deg, #3b1a6e 0%, #1e0a3c 100%)',
+        border: '1px solid rgba(201,151,58,0.5)',
+        color: '#e0ccaa',
+        boxShadow: '0 0 14px rgba(124,58,237,0.25)',
+      } : {
+        background: 'rgba(124,58,237,0.07)',
+        border: '1px solid rgba(124,58,237,0.2)',
+        color: '#6d5a9c',
+      }}
     >
-      {emoji && <span className="text-base leading-none">{emoji}</span>}
+      {emoji && <span className="text-sm leading-none">{emoji}</span>}
       <span>{label}</span>
       {selected && (
         <motion.span
@@ -33,7 +38,7 @@ export function Chip({ label, emoji, selected, onToggle }: ChipProps) {
           animate={{ scale: 1 }}
           className="ml-0.5"
         >
-          <Check size={13} strokeWidth={3} />
+          <Check size={11} strokeWidth={3} style={{ color: '#c9973a' }} />
         </motion.span>
       )}
     </motion.button>

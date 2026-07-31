@@ -124,25 +124,38 @@ export default function Setup() {
     <motion.button
       whileTap={animationsEnabled ? { scale: 0.97 } : undefined}
       onClick={() => setMode(value)}
-      className={[
-        'w-full text-left p-5 rounded-3xl border-2 transition-all duration-200 focus:outline-none',
-        mode === value
-          ? 'border-purple-500 bg-purple-500/10 shadow-lg shadow-purple-500/15'
-          : 'border-white/8 bg-white/3 hover:border-white/15',
-      ].join(' ')}
+      className="w-full text-left p-5 rounded-3xl transition-all duration-200 focus:outline-none"
+      style={{
+        background: mode === value
+          ? 'linear-gradient(135deg, #2d1060 0%, #180835 100%)'
+          : 'rgba(124,58,237,0.06)',
+        border: mode === value
+          ? '1px solid rgba(201,151,58,0.5)'
+          : '1px solid rgba(124,58,237,0.2)',
+        boxShadow: mode === value
+          ? '0 0 20px rgba(124,58,237,0.2), inset 0 1px 0 rgba(201,151,58,0.1)'
+          : 'none',
+      }}
     >
       <div className="flex items-start gap-4">
-        <div className={`p-2.5 rounded-2xl ${mode === value ? 'bg-purple-500/20 text-purple-400' : 'bg-white/5 text-gray-500'}`}>
+        <div
+          className="p-2.5 rounded-2xl"
+          style={{
+            background: mode === value ? 'rgba(201,151,58,0.12)' : 'rgba(124,58,237,0.1)',
+            color: mode === value ? '#c9973a' : '#6d5a9c',
+          }}
+        >
           {icon}
         </div>
         <div>
-          <p className={`font-bold text-base ${mode === value ? 'text-white' : 'text-gray-300'}`}>{title}</p>
-          <p className="text-sm text-gray-500 mt-1 leading-snug">{desc}</p>
+          <p className="font-cinzel font-bold text-sm tracking-wide" style={{ color: mode === value ? '#e0ccaa' : '#9d86c7' }}>{title}</p>
+          <p className="text-xs mt-1 leading-snug" style={{ color: '#5b4d7a' }}>{desc}</p>
         </div>
         {mode === value && (
-          <div className="ml-auto">
-            <div className="w-5 h-5 rounded-full bg-purple-500 flex items-center justify-center">
-              <Check size={11} strokeWidth={3} className="text-white" />
+          <div className="ml-auto shrink-0">
+            <div className="w-5 h-5 rounded-full flex items-center justify-center"
+                 style={{ background: '#c9973a' }}>
+              <Check size={11} strokeWidth={3} className="text-black" />
             </div>
           </div>
         )}
@@ -151,28 +164,34 @@ export default function Setup() {
   );
 
   return (
-    <div className="min-h-screen bg-[#111111] flex flex-col">
+    <div className="min-h-screen flex flex-col" style={{ background: '#07030e' }}>
       {/* Header */}
-      <div className="sticky top-0 z-20 bg-[#111111]/90 backdrop-blur-md border-b border-white/5">
+      <div
+        className="sticky top-0 z-20 backdrop-blur-md"
+        style={{ background: 'rgba(7,3,14,0.90)', borderBottom: '1px solid rgba(124,58,237,0.18)' }}
+      >
         <div className="flex items-center gap-3 px-4 py-4 max-w-lg mx-auto">
           <button
             onClick={goBack}
-            className="p-2 rounded-xl text-gray-400 hover:text-white hover:bg-white/5 transition-colors"
+            className="p-2 rounded-xl transition-colors"
+            style={{ color: '#6d5a9c' }}
           >
             <ChevronLeft size={22} />
           </button>
           <div className="flex-1">
-            <h2 className="text-white font-bold text-lg leading-none">New Game</h2>
-            <p className="text-gray-600 text-xs mt-0.5 capitalize">{step} setup</p>
+            <h2 className="font-cinzel text-sm font-bold tracking-widest" style={{ color: '#c9973a' }}>New Game</h2>
+            <p className="font-cinzel text-xs mt-0.5 tracking-widest capitalize" style={{ color: '#4a3a6a' }}>{step}</p>
           </div>
           {/* Progress dots */}
           <div className="flex gap-1.5">
             {steps.map((s, i) => (
               <div
                 key={s}
-                className={`h-1.5 rounded-full transition-all duration-300 ${
-                  i <= stepIndex ? 'bg-purple-500 w-5' : 'bg-white/10 w-1.5'
-                }`}
+                className="h-1.5 rounded-full transition-all duration-300"
+                style={{
+                  width: i <= stepIndex ? '1.25rem' : '0.375rem',
+                  background: i <= stepIndex ? '#c9973a' : 'rgba(124,58,237,0.2)',
+                }}
               />
             ))}
           </div>
@@ -193,8 +212,8 @@ export default function Setup() {
                 className="flex flex-col gap-5"
               >
                 <div>
-                  <h3 className="text-2xl font-bold text-white">Game Mode</h3>
-                  <p className="text-gray-500 text-sm mt-1">Choose how the imposter plays</p>
+                  <h3 className="font-cinzel text-2xl font-bold tracking-wide" style={{ color: '#e0ccaa' }}>Game Mode</h3>
+                  <p className="text-sm mt-1" style={{ color: '#5b4d7a' }}>Choose how the imposter plays</p>
                 </div>
                 <div className="flex flex-col gap-3">
                   <ModeCard
@@ -223,10 +242,8 @@ export default function Setup() {
                 className="flex flex-col gap-5"
               >
                 <div>
-                  <h3 className="text-2xl font-bold text-white">Categories</h3>
-                  <p className="text-gray-500 text-sm mt-1">
-                    Select one or more — we'll pick one randomly each game
-                  </p>
+                  <h3 className="font-cinzel text-2xl font-bold tracking-wide" style={{ color: '#e0ccaa' }}>Categories</h3>
+                  <p className="text-sm mt-1" style={{ color: '#5b4d7a' }}>Select one or more — a random one is chosen each game</p>
                 </div>
                 <div className="flex flex-wrap gap-2.5">
                   {CATEGORY_REGISTRY.map((cat) => (
@@ -257,10 +274,8 @@ export default function Setup() {
                 className="flex flex-col gap-5"
               >
                 <div>
-                  <h3 className="text-2xl font-bold text-white">Players</h3>
-                  <p className="text-gray-500 text-sm mt-1">
-                    Add 3–20 players
-                  </p>
+                  <h3 className="font-cinzel text-2xl font-bold tracking-wide" style={{ color: '#e0ccaa' }}>Players</h3>
+                  <p className="text-sm mt-1" style={{ color: '#5b4d7a' }}>Add 3–20 players</p>
                 </div>
 
                 {/* Add player input */}
@@ -278,7 +293,13 @@ export default function Setup() {
                   <motion.button
                     whileTap={animationsEnabled ? { scale: 0.92 } : undefined}
                     onClick={addPlayerHandler}
-                    className="shrink-0 bg-purple-600 hover:bg-purple-500 text-white rounded-2xl px-4 flex items-center justify-center transition-colors"
+                    className="shrink-0 rounded-2xl px-4 flex items-center justify-center transition-all duration-200"
+                    style={{
+                      background: 'linear-gradient(135deg, #3b1a6e 0%, #1e0a3c 100%)',
+                      border: '1px solid rgba(201,151,58,0.45)',
+                      color: '#c9973a',
+                      boxShadow: '0 0 12px rgba(124,58,237,0.25)',
+                    }}
                   >
                     <Plus size={22} />
                   </motion.button>
@@ -296,7 +317,7 @@ export default function Setup() {
                         transition={{ duration: 0.2 }}
                       >
                         <Card className="flex items-center gap-3 py-3 px-4">
-                          <span className="text-gray-600 text-sm font-mono w-5 shrink-0 text-center">
+                          <span className="font-cinzel text-xs font-semibold w-5 shrink-0 text-center" style={{ color: '#4a3a6a' }}>
                             {index + 1}
                           </span>
                           {editingId === player.id ? (
@@ -305,18 +326,19 @@ export default function Setup() {
                               value={editValue}
                               onChange={(e) => setEditValue(e.target.value)}
                               onKeyDown={(e) => e.key === 'Enter' && commitEdit()}
-                              className="flex-1 bg-transparent text-white text-base focus:outline-none border-b border-purple-500 pb-0.5"
+                              className="flex-1 bg-transparent text-base focus:outline-none pb-0.5"
+                              style={{ color: '#e0ccaa', borderBottom: '1px solid #c9973a' }}
                               maxLength={24}
                             />
                           ) : (
-                            <span className="flex-1 text-white text-base font-medium">{player.name}</span>
+                            <span className="flex-1 text-sm font-medium" style={{ color: '#e0ccaa' }}>{player.name}</span>
                           )}
                           {editingId === player.id ? (
                             <div className="flex gap-1">
-                              <button onClick={commitEdit} className="p-1.5 text-cyan-400 hover:text-cyan-300">
+                              <button onClick={commitEdit} className="p-1.5 transition-colors" style={{ color: '#c9973a' }}>
                                 <Check size={16} />
                               </button>
-                              <button onClick={() => setEditingId(null)} className="p-1.5 text-gray-500 hover:text-gray-400">
+                              <button onClick={() => setEditingId(null)} className="p-1.5 transition-colors" style={{ color: '#4a3a6a' }}>
                                 <X size={16} />
                               </button>
                             </div>
@@ -324,13 +346,17 @@ export default function Setup() {
                             <div className="flex gap-1">
                               <button
                                 onClick={() => startEditing(player.id, player.name)}
-                                className="p-1.5 text-gray-600 hover:text-gray-300 transition-colors"
+                                className="p-1.5 transition-colors"
+                                style={{ color: '#4a3a6a' }}
                               >
                                 <Pencil size={15} />
                               </button>
                               <button
                                 onClick={() => removePlayer(player.id)}
-                                className="p-1.5 text-gray-600 hover:text-red-400 transition-colors"
+                                className="p-1.5 transition-colors"
+                                style={{ color: '#4a3a6a' }}
+                                onMouseEnter={e => (e.currentTarget.style.color = '#f87171')}
+                                onMouseLeave={e => (e.currentTarget.style.color = '#4a3a6a')}
                               >
                                 <Trash2 size={15} />
                               </button>
@@ -341,9 +367,9 @@ export default function Setup() {
                     ))}
                   </AnimatePresence>
                   {players.length === 0 && (
-                    <div className="text-center py-10 text-gray-600">
-                      <Users size={40} className="mx-auto mb-3 opacity-30" />
-                      <p className="text-sm">Add at least 3 players</p>
+                    <div className="text-center py-10">
+                      <Users size={36} className="mx-auto mb-3" style={{ color: '#2d1a4a', opacity: 0.5 }} />
+                      <p className="font-cinzel text-xs tracking-widest" style={{ color: '#3d2d5a' }}>Add at least 3 players</p>
                     </div>
                   )}
                 </div>
@@ -360,19 +386,19 @@ export default function Setup() {
                 className="flex flex-col gap-5"
               >
                 <div>
-                  <h3 className="text-2xl font-bold text-white">Ready to Play</h3>
-                  <p className="text-gray-500 text-sm mt-1">Review and start</p>
+                  <h3 className="font-cinzel text-2xl font-bold tracking-wide" style={{ color: '#e0ccaa' }}>Ready to Play</h3>
+                  <p className="text-sm mt-1" style={{ color: '#5b4d7a' }}>Review and begin the ritual</p>
                 </div>
 
                 {/* Summary cards */}
                 <Card glow="purple">
                   <div className="flex flex-col gap-4">
-                    <SummaryRow label="Mode" value={mode === 'blind' ? '⚡ Blind Imposter' : '🔀 Similar Words'} />
+                    <SummaryRow label="Mode" value={mode === 'blind' ? 'Blind Imposter' : 'Similar Words'} />
                     <SummaryRow
                       label="Categories"
                       value={
                         CATEGORY_REGISTRY.filter((c) => selectedCategories.includes(c.id))
-                          .map((c) => `${c.emoji} ${c.label}`)
+                          .map((c) => c.label)
                           .join(', ')
                       }
                     />
@@ -382,16 +408,20 @@ export default function Setup() {
 
                 {/* Imposter count */}
                 <div>
-                  <label className="text-sm font-medium text-gray-400 block mb-2">
+                  <label className="font-cinzel text-xs tracking-widest uppercase block mb-2" style={{ color: '#4a3a6a' }}>
                     Number of Imposters
                   </label>
                   <div className="relative">
                     <button
                       onClick={() => setImposterOpen(!imposterOpen)}
-                      className="w-full bg-white/5 border border-white/10 rounded-2xl px-4 py-3.5 text-white text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-purple-500"
+                      className="w-full rounded-2xl px-4 py-3.5 text-left flex items-center justify-between focus:outline-none transition-all duration-200"
+                      style={{
+                        background: 'rgba(124,58,237,0.08)',
+                        border: '1px solid rgba(124,58,237,0.25)',
+                      }}
                     >
-                      <span className="font-semibold">{imposterCount} Imposter{imposterCount > 1 ? 's' : ''}</span>
-                      <ChevronDown size={18} className={`text-gray-500 transition-transform ${imposterOpen ? 'rotate-180' : ''}`} />
+                      <span className="font-cinzel text-sm font-semibold tracking-wide" style={{ color: '#e0ccaa' }}>{imposterCount} Imposter{imposterCount > 1 ? 's' : ''}</span>
+                      <ChevronDown size={18} style={{ color: '#6d5a9c' }} className={`transition-transform ${imposterOpen ? 'rotate-180' : ''}`} />
                     </button>
                     <AnimatePresence>
                       {imposterOpen && (
@@ -399,7 +429,12 @@ export default function Setup() {
                           initial={{ opacity: 0, y: -8 }}
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: -8 }}
-                          className="absolute top-full mt-2 left-0 right-0 bg-[#242424] border border-white/10 rounded-2xl overflow-hidden z-10 shadow-xl"
+                          className="absolute top-full mt-2 left-0 right-0 rounded-2xl overflow-hidden z-10"
+                          style={{
+                            background: '#100619',
+                            border: '1px solid rgba(124,58,237,0.3)',
+                            boxShadow: '0 8px 32px rgba(0,0,0,0.6)',
+                          }}
                         >
                           {[1, 2, 3].map((n) => {
                             const disabled = n > maxImposters;
@@ -408,15 +443,17 @@ export default function Setup() {
                                 key={n}
                                 onClick={() => { if (!disabled) { setImposterCount(n); setImposterOpen(false); } }}
                                 disabled={disabled}
-                                className={[
-                                  'w-full px-4 py-3 text-left flex items-center justify-between transition-colors',
-                                  n === imposterCount ? 'bg-purple-600/20 text-white' : 'text-gray-300 hover:bg-white/5',
-                                  disabled ? 'opacity-30 cursor-not-allowed' : '',
-                                ].join(' ')}
+                                className="w-full px-4 py-3 text-left flex items-center justify-between transition-all duration-150"
+                                style={{
+                                  background: n === imposterCount ? 'rgba(124,58,237,0.18)' : 'transparent',
+                                  color: disabled ? '#3d2d5a' : n === imposterCount ? '#e0ccaa' : '#9d86c7',
+                                  opacity: disabled ? 0.4 : 1,
+                                  cursor: disabled ? 'not-allowed' : 'pointer',
+                                }}
                               >
-                                <span>{n} Imposter{n > 1 ? 's' : ''}</span>
-                                {disabled && <span className="text-xs text-gray-600">Needs {n * 2 + 1}+ players</span>}
-                                {n === imposterCount && !disabled && <Check size={15} className="text-purple-400" />}
+                                <span className="font-cinzel text-xs tracking-wide">{n} Imposter{n > 1 ? 's' : ''}</span>
+                                {disabled && <span className="text-xs" style={{ color: '#3d2d5a' }}>Needs {n * 2 + 1}+ players</span>}
+                                {n === imposterCount && !disabled && <Check size={15} style={{ color: '#c9973a' }} />}
                               </button>
                             );
                           })}
@@ -441,7 +478,8 @@ export default function Setup() {
       </div>
 
       {/* Fixed bottom CTA */}
-      <div className="fixed bottom-0 left-0 right-0 bg-[#111111]/95 backdrop-blur-md border-t border-white/5 px-4 py-4 z-20">
+      <div className="fixed bottom-0 left-0 right-0 backdrop-blur-md px-4 py-4 z-20"
+           style={{ background: 'rgba(7,3,14,0.95)', borderTop: '1px solid rgba(124,58,237,0.18)' }}>
         <div className="max-w-lg mx-auto">
           {step === 'review' ? (
             <Button
@@ -450,7 +488,7 @@ export default function Setup() {
               onClick={startGame}
               disabled={!canStart}
             >
-              Start Game 🎮
+              Begin the Ritual
             </Button>
           ) : (
             <Button
@@ -474,8 +512,8 @@ export default function Setup() {
 function SummaryRow({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex flex-col gap-0.5">
-      <span className="text-xs text-gray-600 uppercase tracking-wider font-semibold">{label}</span>
-      <span className="text-sm text-gray-300 font-medium leading-snug">{value}</span>
+      <span className="font-cinzel text-xs tracking-widest uppercase" style={{ color: '#4a3a6a' }}>{label}</span>
+      <span className="font-cinzel text-xs font-semibold leading-snug" style={{ color: '#c9973a' }}>{value}</span>
     </div>
   );
 }
