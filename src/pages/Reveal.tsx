@@ -135,6 +135,16 @@ function TarotCardBack() {
   );
 }
 
+/* ─── Dynamic font size based on word length ─────────────── */
+function wordFontSize(word: string): string {
+  const len = word.length;
+  if (len <= 8)  return '30px';
+  if (len <= 12) return '24px';
+  if (len <= 17) return '19px';
+  if (len <= 22) return '15px';
+  return '12px';
+}
+
 /* ─── Crew role card face ─────────────────────────────────── */
 function CrewFace({ word }: { word: string }) {
   return (
@@ -186,7 +196,7 @@ function CrewFace({ word }: { word: string }) {
                display: 'flex', alignItems: 'center', justifyContent: 'center',
                height: '100%', textAlign: 'center',
                fontFamily: 'Georgia, serif',
-               fontSize: word.length > 10 ? '22px' : '30px',
+               fontSize: wordFontSize(word),
                fontWeight: '700',
                color: '#e0f7ff',
                lineHeight: '1.2',
@@ -270,7 +280,7 @@ function ImposterFace({ word, blind }: { word?: string; blind: boolean }) {
                    display: 'flex', alignItems: 'center', justifyContent: 'center',
                    height: '100%', textAlign: 'center',
                    fontFamily: 'Georgia, serif',
-                   fontSize: word && word.length > 10 ? '22px' : '30px',
+                   fontSize: word ? wordFontSize(word) : '30px',
                    fontWeight: '700',
                    color: '#fecaca',
                    lineHeight: '1.2',
@@ -354,8 +364,10 @@ export default function Reveal() {
   };
 
   /* ── Glow color based on role + phase ── */
+  // In similar mode the imposter's card looks like a crew card (no red reveal)
+  const isSimilarImposter = isImposter && session.mode === 'similar';
   const glowClass = showRole
-    ? isImposter ? 'glow-red' : 'glow-cyan'
+    ? (isImposter && !isSimilarImposter) ? 'glow-red' : 'glow-cyan'
     : 'glow-purple';
 
   return (
@@ -367,7 +379,7 @@ export default function Reveal() {
         <motion.div
           animate={{
             background: showRole
-              ? isImposter
+              ? (isImposter && !isSimilarImposter)
                 ? 'radial-gradient(ellipse at 50% 60%, rgba(185,28,28,0.12) 0%, transparent 65%)'
                 : 'radial-gradient(ellipse at 50% 60%, rgba(8,145,178,0.12) 0%, transparent 65%)'
               : 'radial-gradient(ellipse at 50% 60%, rgba(109,40,217,0.12) 0%, transparent 65%)',
@@ -426,7 +438,7 @@ export default function Reveal() {
             className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-4/5 h-6 rounded-full blur-xl pointer-events-none"
             style={{
               background: showRole
-                ? isImposter
+                ? (isImposter && !isSimilarImposter)
                   ? 'rgba(220,38,38,0.6)'
                   : 'rgba(6,182,212,0.6)'
                 : 'rgba(139,92,246,0.6)',
@@ -445,7 +457,8 @@ export default function Reveal() {
               style={{ aspectRatio: '200/320' }}
             >
               {showRole ? (
-                isImposter
+                // In similar mode the imposter sees a normal crew card (their similar word, no red reveal)
+                (isImposter && !isSimilarImposter)
                   ? <ImposterFace word={current.word} blind={session.mode === 'blind'} />
                   : <CrewFace word={current.word || ''} />
               ) : (

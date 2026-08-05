@@ -13,7 +13,8 @@ export function buildGameSession(
   mode: GameMode,
   categories: CategoryData[],
   players: Player[],
-  imposterCount: number
+  imposterCount: number,
+  randomizePlayerOrder: boolean = true
 ): GameSession {
   if (categories.length === 0) throw new Error('No categories available.');
   if (players.length < 3) throw new Error('Need at least 3 players.');
@@ -40,15 +41,15 @@ export function buildGameSession(
     imposterWord = pair.imposter;
   }
 
-  // 3. Shuffle players
-  const shuffledPlayers = secureShuffle(players);
+  // 3. Decide player order
+  const orderedPlayers = randomizePlayerOrder ? secureShuffle(players) : [...players];
 
-  // 4. Assign imposters (first N of shuffled list are imposters, then re-shuffle positions)
+  // 4. Assign imposters (first N of shuffled indices are imposters)
   const imposterIndices = new Set(
-    secureShuffle([...Array(shuffledPlayers.length).keys()]).slice(0, imposterCount)
+    secureShuffle([...Array(orderedPlayers.length).keys()]).slice(0, imposterCount)
   );
 
-  const reveals = shuffledPlayers.map((player, idx) => {
+  const reveals = orderedPlayers.map((player, idx) => {
     const isImposter = imposterIndices.has(idx);
     return {
       player,

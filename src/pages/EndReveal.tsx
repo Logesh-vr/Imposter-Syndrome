@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { useState, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
-import { Home, RefreshCw, Mic, MessageCircle, Users, Crown } from 'lucide-react';
+import { Home, RefreshCw, Mic, MessageCircle, Users, Crown, Shuffle } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { Card } from '../components/ui/Card';
 import { useGameStore } from '../store/gameStore';
@@ -21,6 +21,15 @@ export default function EndReveal() {
 
   const handleNewGame = () => { clearSession(); navigate('/setup'); };
   const handleHome = () => { clearSession(); resetSetup(); navigate('/'); };
+
+  // ── Who goes first? ─────────────────────────────────────────
+  const players = session?.reveals.map((r) => r.player.name) ?? [];
+  const pickRandom = useCallback(
+    () => players.length > 0 ? players[Math.floor(Math.random() * players.length)] : null,
+    [players.join(',')]
+  );
+  const [firstPlayer, setFirstPlayer] = useState<string | null>(() => pickRandom());
+  const reroll = () => setFirstPlayer(pickRandom());
 
   const container: Variants = {
     hidden: { opacity: 0 },
@@ -99,6 +108,86 @@ export default function EndReveal() {
             Put the phone away.<br />Now play face to face.
           </p>
         </motion.div>
+
+        {/* Who Goes First card */}
+        {firstPlayer && (
+          <motion.div variants={animationsEnabled ? item : undefined}>
+            <div
+              className="rounded-2xl overflow-hidden"
+              style={{
+                background: 'linear-gradient(135deg, #1a0a35 0%, #0d0620 100%)',
+                border: '1px solid rgba(201,151,58,0.3)',
+                boxShadow: '0 0 28px rgba(124,58,237,0.2)',
+              }}
+            >
+              {/* Header */}
+              <div
+                className="px-4 py-3 flex items-center justify-between"
+                style={{ borderBottom: '1px solid rgba(124,58,237,0.15)' }}
+              >
+                <span
+                  className="font-cinzel text-xs font-bold tracking-widest uppercase"
+                  style={{ color: '#c9973a' }}
+                >
+                  🎲 Who Goes First?
+                </span>
+                <button
+                  onClick={reroll}
+                  className="flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition-all duration-150"
+                  style={{
+                    background: 'rgba(124,58,237,0.12)',
+                    border: '1px solid rgba(124,58,237,0.25)',
+                    color: '#7c3aed',
+                  }}
+                >
+                  <Shuffle size={12} />
+                  <span className="font-cinzel text-xs tracking-wide">Pick Again</span>
+                </button>
+              </div>
+
+              {/* Player spotlight */}
+              <div className="flex flex-col items-center justify-center gap-2 py-7 px-4">
+                {/* Animated glow orb behind name */}
+                <motion.div
+                  key={firstPlayer}
+                  initial={animationsEnabled ? { scale: 0.6, opacity: 0 } : undefined}
+                  animate={{ scale: 1, opacity: 1 }}
+                  transition={{ type: 'spring', stiffness: 280, damping: 20 }}
+                  className="relative flex items-center justify-center"
+                >
+                  <div
+                    className="absolute w-24 h-24 rounded-full blur-2xl"
+                    style={{ background: 'rgba(201,151,58,0.18)' }}
+                  />
+                  <div
+                    className="relative w-16 h-16 rounded-full flex items-center justify-center"
+                    style={{
+                      background: 'radial-gradient(circle, #3b1a6e 0%, #1a0533 100%)',
+                      border: '2px solid rgba(201,151,58,0.5)',
+                      boxShadow: '0 0 20px rgba(201,151,58,0.3)',
+                    }}
+                  >
+                    <span style={{ fontSize: '1.6rem' }}>🎯</span>
+                  </div>
+                </motion.div>
+
+                <motion.p
+                  key={`name-${firstPlayer}`}
+                  initial={animationsEnabled ? { opacity: 0, y: 8 } : undefined}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.1 }}
+                  className="font-cinzel text-xl font-bold tracking-wide text-center mt-1"
+                  style={{ color: '#e0ccaa' }}
+                >
+                  {firstPlayer}
+                </motion.p>
+                <p className="font-cinzel text-xs tracking-widest" style={{ color: '#5b4d7a' }}>
+                  starts the round
+                </p>
+              </div>
+            </div>
+          </motion.div>
+        )}
 
         {/* Rules card */}
         <motion.div variants={animationsEnabled ? item : undefined}>

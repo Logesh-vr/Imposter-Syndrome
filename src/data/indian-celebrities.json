@@ -1,0 +1,158 @@
+{
+  "category": "Famous Indian Celebrities",
+  "words": [
+    "Shah Rukh Khan",
+    "Salman Khan",
+    "Aamir Khan",
+    "Amitabh Bachchan",
+    "Hrithik Roshan",
+    "Deepika Padukone",
+    "Priyanka Chopra",
+    "Kareena Kapoor",
+    "Aishwarya Rai",
+    "Katrina Kaif",
+    "Shahid Kapoor",
+    "Ranveer Singh",
+    "Ranbir Kapoor",
+    "Akshay Kumar",
+    "Ajay Devgn",
+    "Rajinikanth",
+    "Kamal Haasan",
+    "Vijay",
+    "Nayanthara",
+    "Rashmika Mandanna",
+    "Prabhas",
+    "Allu Arjun",
+    "Ram Charan",
+    "Jr NTR",
+    "Mahesh Babu",
+    "Virat Kohli",
+    "Sachin Tendulkar",
+    "MS Dhoni",
+    "Rohit Sharma",
+    "Hardik Pandya",
+    "PV Sindhu",
+    "Neeraj Chopra",
+    "Mary Kom",
+    "Saina Nehwal",
+    "Sania Mirza",
+    "AR Rahman",
+    "Arijit Singh",
+    "Shreya Ghoshal",
+    "Sonu Nigam",
+    "Narendra Modi",
+    "Ratan Tata",
+    "Mukesh Ambani",
+    "Sundar Pichai"
+  ],
+  "pairs": [
+    {
+      "crew": "Shah Rukh Khan",
+      "imposter": "Salman Khan"
+    },
+    {
+      "crew": "Shah Rukh Khan",
+      "imposter": "Aamir Khan"
+    },
+    {
+      "crew": "Salman Khan",
+      "imposter": "Akshay Kumar"
+    },
+    {
+      "crew": "Hrithik Roshan",
+      "imposter": "Ranveer Singh"
+    },
+    {
+      "crew": "Deepika Padukone",
+      "imposter": "Priyanka Chopra"
+    },
+    {
+      "crew": "Kareena Kapoor",
+      "imposter": "Katrina Kaif"
+    },
+    {
+      "crew": "Aishwarya Rai",
+      "imposter": "Deepika Padukone"
+    },
+    {
+      "crew": "Ranbir Kapoor",
+      "imposter": "Ranveer Singh"
+    },
+    {
+      "crew": "Shahid Kapoor",
+      "imposter": "Ranbir Kapoor"
+    },
+    {
+      "crew": "Ajay Devgn",
+      "imposter": "Akshay Kumar"
+    },
+    {
+      "crew": "Rajinikanth",
+      "imposter": "Kamal Haasan"
+    },
+    {
+      "crew": "Vijay",
+      "imposter": "Allu Arjun"
+    },
+    {
+      "crew": "Prabhas",
+      "imposter": "Jr NTR"
+    },
+    {
+      "crew": "Allu Arjun",
+      "imposter": "Ram Charan"
+    },
+    {
+      "crew": "Ram Charan",
+      "imposter": "Jr NTR"
+    },
+    {
+      "crew": "Mahesh Babu",
+      "imposter": "Prabhas"
+    },
+    {
+      "crew": "Nayanthara",
+      "imposter": "Rashmika Mandanna"
+    },
+    {
+      "crew": "Virat Kohli",
+      "imposter": "Rohit Sharma"
+    },
+    {
+      "crew": "Sachin Tendulkar",
+      "imposter": "MS Dhoni"
+    },
+    {
+      "crew": "MS Dhoni",
+      "imposter": "Hardik Pandya"
+    },
+    {
+      "crew": "PV Sindhu",
+      "imposter": "Saina Nehwal"
+    },
+    {
+      "crew": "Sania Mirza",
+      "imposter": "PV Sindhu"
+    },
+    {
+      "crew": "Neeraj Chopra",
+      "imposter": "Mary Kom"
+    },
+    {
+      "crew": "Arijit Singh",
+      "imposter": "Sonu Nigam"
+    },
+    {
+      "crew": "AR Rahman",
+      "imposter": "Arijit Singh"
+    },
+    {
+      "crew": "Shreya Ghoshal",
+      "imposter": "Arijit Singh"
+    },
+    {
+      "crew": "Ratan Tata",
+      "imposter": "Mukesh Ambani"
+    }
+  ]
+}

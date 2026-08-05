@@ -1,0 +1,32 @@
+{
+  "category": "Popular Apps",
+  "words": [
+    "Instagram", "Facebook", "WhatsApp", "Telegram", "X (Twitter)",
+    "LinkedIn", "Snapchat", "TikTok", "YouTube", "Netflix",
+    "Amazon Prime Video", "Disney+", "Spotify", "Apple Music", "Pinterest",
+    "Reddit", "Discord", "Twitch", "Zoom", "Google Meet",
+    "Skype", "Tinder", "Bumble", "Uber", "Ola",
+    "Airbnb", "Amazon", "Flipkart", "Zomato", "Swiggy",
+    "Paytm", "Google Pay", "PhonePe", "ChatGPT", "Notion",
+    "Slack", "Microsoft Teams", "Trello", "Canva", "Figma",
+    "Duolingo", "Strava", "MyFitnessPal", "Google Maps", "Waze"
+  ],
+  "pairs": [
+    { "crew": "Instagram", "imposter": "Snapchat" },
+    { "crew": "WhatsApp", "imposter": "Telegram" },
+    { "crew": "Facebook", "imposter": "LinkedIn" },
+    { "crew": "X (Twitter)", "imposter": "Reddit" },
+    { "crew": "YouTube", "imposter": "TikTok" },
+    { "crew": "Netflix", "imposter": "Amazon Prime Video" },
+    { "crew": "Spotify", "imposter": "Apple Music" },
+    { "crew": "Zoom", "imposter": "Google Meet" },
+    { "crew": "Tinder", "imposter": "Bumble" },
+    { "crew": "Uber", "imposter": "Ola" },
+    { "crew": "Zomato", "imposter": "Swiggy" },
+    { "crew": "Google Pay", "imposter": "PhonePe" },
+    { "crew": "Slack", "imposter": "Microsoft Teams" },
+    { "crew": "Notion", "imposter": "Trello" },
+    { "crew": "Canva", "imposter": "Figma" },
+    { "crew": "Google Maps", "imposter": "Waze" }
+  ]
+}

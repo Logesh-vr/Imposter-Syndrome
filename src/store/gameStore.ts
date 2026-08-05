@@ -16,6 +16,7 @@ interface SetupState {
   selectedCategories: string[];
   players: Player[];
   imposterCount: number;
+  randomizePlayerOrder: boolean;
 
   setMode: (mode: GameMode) => void;
   toggleCategory: (category: string) => void;
@@ -24,6 +25,7 @@ interface SetupState {
   removePlayer: (id: string) => void;
   updatePlayer: (id: string, name: string) => void;
   setImposterCount: (count: number) => void;
+  setRandomizePlayerOrder: (val: boolean) => void;
   resetSetup: () => void;
 }
 
@@ -67,6 +69,7 @@ export const useGameStore = create<GameStore>()(
       selectedCategories: [],
       players: [],
       imposterCount: 1,
+      randomizePlayerOrder: true,
 
       setMode: (mode) => set({ mode }),
       toggleCategory: (category) =>
@@ -92,8 +95,9 @@ export const useGameStore = create<GameStore>()(
           ),
         })),
       setImposterCount: (count) => set({ imposterCount: count }),
+      setRandomizePlayerOrder: (randomizePlayerOrder) => set({ randomizePlayerOrder }),
       resetSetup: () =>
-        set({ mode: 'blind', selectedCategories: [], players: [], imposterCount: 1 }),
+        set({ mode: 'blind', selectedCategories: [], players: [], imposterCount: 1, randomizePlayerOrder: true }),
 
       // ---- Session ----
       session: null,
@@ -124,6 +128,7 @@ export const useGameStore = create<GameStore>()(
         selectedCategories: state.selectedCategories,
         players: state.players,
         imposterCount: state.imposterCount,
+        randomizePlayerOrder: state.randomizePlayerOrder,
         settings: state.settings,
       }),
     }

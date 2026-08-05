@@ -1,0 +1,36 @@
+{
+  "category": "Famous Cricketers",
+  "words": [
+    "MS Dhoni", "Virat Kohli", "Rohit Sharma", "Sachin Tendulkar", "AB de Villiers",
+    "Chris Gayle", "David Warner", "Kane Williamson", "Jasprit Bumrah", "Rashid Khan",
+    "Sunil Narine", "Andre Russell", "Lasith Malinga", "Yuvraj Singh", "Suresh Raina",
+    "Ravindra Jadeja", "Hardik Pandya", "KL Rahul", "Rishabh Pant", "Shikhar Dhawan",
+    "Ben Stokes", "Jofra Archer", "Trent Boult", "Pat Cummins", "Mitchell Starc",
+    "Faf du Plessis", "Glenn Maxwell", "Jos Buttler", "Quinton de Kock", "Kagiso Rabada",
+    "Kieron Pollard", "Dwayne Bravo", "Shane Watson", "Brendon McCullum", "Virender Sehwag",
+    "Gautam Gambhir", "Sourav Ganguly", "Rahul Dravid", "Anil Kumble", "Harbhajan Singh",
+    "Zaheer Khan", "Ricky Ponting", "Muttiah Muralitharan", "Brett Lee", "Shane Warne"
+  ],
+  "pairs": [
+    { "crew": "MS Dhoni", "imposter": "Rohit Sharma" },
+    { "crew": "Virat Kohli", "imposter": "AB de Villiers" },
+    { "crew": "Sachin Tendulkar", "imposter": "Virat Kohli" },
+    { "crew": "Chris Gayle", "imposter": "Andre Russell" },
+    { "crew": "Jasprit Bumrah", "imposter": "Lasith Malinga" },
+    { "crew": "Sunil Narine", "imposter": "Rashid Khan" },
+    { "crew": "Yuvraj Singh", "imposter": "Suresh Raina" },
+    { "crew": "Hardik Pandya", "imposter": "Kieron Pollard" },
+    { "crew": "KL Rahul", "imposter": "Rishabh Pant" },
+    { "crew": "David Warner", "imposter": "Shikhar Dhawan" },
+    { "crew": "Trent Boult", "imposter": "Mitchell Starc" },
+    { "crew": "Faf du Plessis", "imposter": "Kane Williamson" },
+    { "crew": "Glenn Maxwell", "imposter": "Jos Buttler" },
+    { "crew": "Virender Sehwag", "imposter": "Gautam Gambhir" },
+    { "crew": "Sourav Ganguly", "imposter": "Rahul Dravid" },
+    { "crew": "Ricky Ponting", "imposter": "Brendon McCullum" },
+    { "crew": "Dwayne Bravo", "imposter": "Kieron Pollard" },
+    { "crew": "Ravindra Jadeja", "imposter": "Hardik Pandya" },
+    { "crew": "Shane Warne", "imposter": "Muttiah Muralitharan" },
+    { "crew": "Anil Kumble", "imposter": "Harbhajan Singh" }
+  ]
+}

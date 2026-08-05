@@ -1,0 +1,36 @@
+{
+  "category": "Professions",
+  "words": [
+    "Doctor", "Engineer", "Teacher", "Lawyer", "Architect", "Nurse", "Pilot",
+    "Chef", "Photographer", "Journalist", "Accountant", "Dentist", "Pharmacist",
+    "Surgeon", "Veterinarian", "Scientist", "Psychologist", "Astronaut", "Artist",
+    "Writer", "Musician", "Actor", "Director", "Designer", "Developer",
+    "Electrician", "Plumber", "Carpenter", "Mechanic", "Farmer",
+    "Police Officer", "Firefighter", "Soldier", "Judge", "Politician",
+    "Economist", "Sociologist", "Anthropologist", "Archaeologist", "Librarian",
+    "Professor", "Researcher", "Data Analyst", "Marketing Manager", "HR Manager",
+    "Civil Engineer", "Software Engineer", "Mechanical Engineer", "Banker", "Trader"
+  ],
+  "pairs": [
+    { "crew": "Doctor", "imposter": "Nurse" },
+    { "crew": "Doctor", "imposter": "Pharmacist" },
+    { "crew": "Surgeon", "imposter": "Dentist" },
+    { "crew": "Lawyer", "imposter": "Judge" },
+    { "crew": "Pilot", "imposter": "Astronaut" },
+    { "crew": "Chef", "imposter": "Baker" },
+    { "crew": "Teacher", "imposter": "Professor" },
+    { "crew": "Engineer", "imposter": "Architect" },
+    { "crew": "Software Engineer", "imposter": "Data Analyst" },
+    { "crew": "Civil Engineer", "imposter": "Architect" },
+    { "crew": "Journalist", "imposter": "Writer" },
+    { "crew": "Photographer", "imposter": "Videographer" },
+    { "crew": "Actor", "imposter": "Director" },
+    { "crew": "Musician", "imposter": "Singer" },
+    { "crew": "Police Officer", "imposter": "Soldier" },
+    { "crew": "Firefighter", "imposter": "Paramedic" },
+    { "crew": "Psychologist", "imposter": "Psychiatrist" },
+    { "crew": "Electrician", "imposter": "Plumber" },
+    { "crew": "Farmer", "imposter": "Gardener" },
+    { "crew": "Banker", "imposter": "Accountant" }
+  ]
+}

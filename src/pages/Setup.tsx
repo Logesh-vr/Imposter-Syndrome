@@ -18,6 +18,7 @@ import { Button } from '../components/ui/Button';
 import { Card } from '../components/ui/Card';
 import { Chip } from '../components/ui/Chip';
 import { Input } from '../components/ui/Input';
+import { Toggle } from '../components/ui/Toggle';
 import { useGameStore } from '../store/gameStore';
 import { CATEGORY_REGISTRY, getCategoriesById } from '../data';
 import { buildGameSession } from '../utils/gameLogic';
@@ -32,6 +33,7 @@ export default function Setup() {
     selectedCategories, toggleCategory,
     players, addPlayer, removePlayer, updatePlayer,
     imposterCount, setImposterCount,
+    randomizePlayerOrder, setRandomizePlayerOrder,
     setSession,
   } = useGameStore();
 
@@ -80,7 +82,7 @@ export default function Setup() {
   const startGame = () => {
     try {
       const cats = getCategoriesById(selectedCategories);
-      const session = buildGameSession(mode, cats, players, imposterCount);
+      const session = buildGameSession(mode, cats, players, imposterCount, randomizePlayerOrder);
       setSession(session);
       navigate('/reveal');
     } catch (e) {
@@ -245,19 +247,57 @@ export default function Setup() {
                   <h3 className="font-cinzel text-2xl font-bold tracking-wide" style={{ color: '#e0ccaa' }}>Categories</h3>
                   <p className="text-sm mt-1" style={{ color: '#5b4d7a' }}>Select one or more — a random one is chosen each game</p>
                 </div>
-                <div className="flex flex-wrap gap-2.5">
-                  {CATEGORY_REGISTRY.map((cat) => (
-                    <Chip
-                      key={cat.id}
-                      label={cat.label}
-                      emoji={cat.emoji}
-                      selected={selectedCategories.includes(cat.id)}
-                      onToggle={() => toggleCategory(cat.id)}
-                    />
-                  ))}
+
+                {/* 2-column square card grid */}
+                <div className="grid grid-cols-3 gap-2.5">
+                  {CATEGORY_REGISTRY.map((cat) => {
+                    const isSelected = selectedCategories.includes(cat.id);
+                    return (
+                      <motion.button
+                        key={cat.id}
+                        whileTap={animationsEnabled ? { scale: 0.95 } : undefined}
+                        onClick={() => toggleCategory(cat.id)}
+                        className="relative w-full focus:outline-none rounded-2xl"
+                        style={{
+                          aspectRatio: '1 / 1',
+                          background: isSelected
+                            ? 'linear-gradient(135deg, #2d1060 0%, #180835 100%)'
+                            : 'rgba(124,58,237,0.06)',
+                          border: isSelected
+                            ? '1.5px solid rgba(201,151,58,0.55)'
+                            : '1.5px solid rgba(124,58,237,0.22)',
+                          boxShadow: isSelected
+                            ? '0 0 18px rgba(124,58,237,0.25), inset 0 1px 0 rgba(201,151,58,0.1)'
+                            : 'none',
+                        }}
+                      >
+                        {/* Selected checkmark badge */}
+                        {isSelected && (
+                          <div
+                            className="absolute top-2 right-2 w-5 h-5 rounded-full flex items-center justify-center"
+                            style={{ background: '#c9973a' }}
+                          >
+                            <Check size={10} strokeWidth={3} className="text-black" />
+                          </div>
+                        )}
+
+                        {/* Card content — vertically centred */}
+                        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-3">
+                          <span style={{ fontSize: '2rem', lineHeight: 1 }}>{cat.emoji}</span>
+                          <span
+                            className="font-cinzel text-xs font-semibold text-center leading-tight"
+                            style={{ color: isSelected ? '#e0ccaa' : '#7a6a9c' }}
+                          >
+                            {cat.label}
+                          </span>
+                        </div>
+                      </motion.button>
+                    );
+                  })}
                 </div>
+
                 {selectedCategories.length === 0 && (
-                  <p className="text-xs text-amber-500/80 bg-amber-500/10 rounded-xl px-3 py-2">
+                  <p className="text-xs text-amber-500/80 bg-amber-500/10 rounded-xl px-3 py-2 text-center">
                     Select at least one category to continue
                   </p>
                 )}
@@ -307,6 +347,14 @@ export default function Setup() {
 
                 {/* Player list */}
                 <div className="flex flex-col gap-2">
+                  <div className="mb-2 mt-1">
+                    <Toggle
+                      checked={randomizePlayerOrder}
+                      onChange={setRandomizePlayerOrder}
+                      label="Randomize reveal order"
+                      description="If disabled, cards are revealed in the exact order inputted above."
+                    />
+                  </div>
                   <AnimatePresence>
                     {players.map((player, index) => (
                       <motion.div

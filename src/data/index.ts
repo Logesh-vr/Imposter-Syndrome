@@ -22,6 +22,12 @@ import animalsData from './animals.json';
 import mobileGamesData from './mobile-games.json';
 import animeData from './anime.json';
 import sportsData from './sports.json';
+import professionsData from './professions.json';
+import indianCelebritiesData from './indian-celebrities.json';
+import tamilActorsData from './tamil-actors.json';
+import tamilMoviesData from './tamil-movies.json';
+import cricketersData from './cricketers.json';
+import appsData from './apps.json';
 
 export interface CategoryMeta {
   id: string;
@@ -40,8 +46,14 @@ export const CATEGORY_REGISTRY: CategoryMeta[] = [
   { id: 'famous-places', label: 'Famous Places',       emoji: '🗺️', data: famousPlacesData as CategoryData },
   { id: 'animals',       label: 'Animals',             emoji: '🐯', data: animalsData as CategoryData },
   { id: 'mobile-games',  label: 'Mobile Games',        emoji: '🎮', data: mobileGamesData as CategoryData },
-  { id: 'anime',         label: 'Famous Anime',        emoji: '⛩️', data: animeData as CategoryData },
-  { id: 'sports',        label: 'Sports',              emoji: '⚽', data: sportsData as CategoryData },
+  { id: 'anime',               label: 'Famous Anime',              emoji: '⛩️', data: animeData as CategoryData },
+  { id: 'sports',              label: 'Sports',                    emoji: '⚽', data: sportsData as CategoryData },
+  { id: 'professions',         label: 'Professions',               emoji: '💼', data: professionsData as CategoryData },
+  { id: 'indian-celebrities',  label: 'Indian Celebrities',        emoji: '🌟', data: indianCelebritiesData as CategoryData },
+  { id: 'tamil-actors',        label: 'Tamil Actors & Actresses',  emoji: '🎬', data: tamilActorsData as CategoryData },
+  { id: 'tamil-movies',        label: 'Famous Tamil Movies',       emoji: '🎥', data: tamilMoviesData as CategoryData },
+  { id: 'cricketers',          label: 'Famous Cricketers',         emoji: '🏏', data: cricketersData as CategoryData },
+  { id: 'apps',                label: 'Popular Apps & Media',      emoji: '📱', data: appsData as CategoryData },
 ];
 
 /** Get CategoryData objects for an array of category IDs */

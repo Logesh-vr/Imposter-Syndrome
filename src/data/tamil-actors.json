@@ -1,0 +1,122 @@
+{
+  "category": "Tamil Actors & Actresses",
+  "words": [
+    "Rajinikanth",
+    "Kamal Haasan",
+    "Vijay",
+    "Ajith Kumar",
+    "Dhanush",
+    "Vikram",
+    "Suriya",
+    "Karthi",
+    "Sivakarthikeyan",
+    "Vijay Sethupathi",
+    "Fahadh Faasil",
+    "STR (Simbu)",
+    "Arya",
+    "Jiiva",
+    "Jayam Ravi",
+    "Vishal",
+    "Prashanth",
+    "Madhavan",
+    "Nayanthara",
+    "Trisha",
+    "Samantha",
+    "Anushka Shetty",
+    "Kajal Aggarwal",
+    "Tamannaah",
+    "Shruti Haasan",
+    "Jyothika",
+    "Asin",
+    "Sneha",
+    "Bhavana",
+    "Pooja Hegde",
+    "Regina Cassandra",
+    "Hansika Motwani",
+    "Keerthy Suresh",
+    "Rashmika Mandanna",
+    "Sai Pallavi"
+  ],
+  "pairs": [
+    {
+      "crew": "Rajinikanth",
+      "imposter": "Kamal Haasan"
+    },
+    {
+      "crew": "Vijay",
+      "imposter": "Ajith Kumar"
+    },
+    {
+      "crew": "Vijay",
+      "imposter": "Dhanush"
+    },
+    {
+      "crew": "Suriya",
+      "imposter": "Karthi"
+    },
+    {
+      "crew": "Vikram",
+      "imposter": "Kamal Haasan"
+    },
+    {
+      "crew": "Sivakarthikeyan",
+      "imposter": "STR (Simbu)"
+    },
+    {
+      "crew": "Vijay Sethupathi",
+      "imposter": "Fahadh Faasil"
+    },
+    {
+      "crew": "Dhanush",
+      "imposter": "Madhavan"
+    },
+    {
+      "crew": "Arya",
+      "imposter": "Jayam Ravi"
+    },
+    {
+      "crew": "Vishal",
+      "imposter": "Prashanth"
+    },
+    {
+      "crew": "Nayanthara",
+      "imposter": "Trisha"
+    },
+    {
+      "crew": "Samantha",
+      "imposter": "Trisha"
+    },
+    {
+      "crew": "Anushka Shetty",
+      "imposter": "Kajal Aggarwal"
+    },
+    {
+      "crew": "Tamannaah",
+      "imposter": "Kajal Aggarwal"
+    },
+    {
+      "crew": "Shruti Haasan",
+      "imposter": "Pooja Hegde"
+    },
+    {
+      "crew": "Keerthy Suresh",
+      "imposter": "Sai Pallavi"
+    },
+    {
+      "crew": "Jyothika",
+      "imposter": "Sneha"
+    },
+    {
+      "crew": "Rashmika Mandanna",
+      "imposter": "Sai Pallavi"
+    },
+    {
+      "crew": "Aishwarya Rajesh",
+      "imposter": "Regina Cassandra"
+    },
+    {
+      "crew": "Hansika Motwani",
+      "imposter": "Amala Paul"
+    }
+  ]
+}
